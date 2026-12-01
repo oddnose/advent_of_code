@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.10.0)
+project(advent_of_code VERSION 0.1.0 LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 20)
+
+set(SOURCE_FILES 
+	src/2026/day_1.cpp
+)
+set(CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -g")
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+add_library(aoc_lib ${SOURCE_FILES})
+
+add_executable(aoc src/main.cpp)
+target_link_libraries(aoc PRIVATE aoc_lib)
+
+target_include_directories(aoc PRIVATE src)
