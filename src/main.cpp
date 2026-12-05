@@ -8,6 +8,7 @@
 #include "2026/day_2.hpp"
 #include "2026/day_3.hpp"
 #include "2026/day_4.hpp"
+#include "2026/day_5.hpp"
 
 
 void find_day(std::string day, std::string input_file) {
@@ -17,6 +18,7 @@ void find_day(std::string day, std::string input_file) {
 	lookup_map["202602"] = solve_202602;
 	lookup_map["202603"] = solve_202603;
 	lookup_map["202604"] = solve_202604;
+	lookup_map["202605"] = solve_202605;
 
 	if (!lookup_map.contains(day)) {
 		std::cerr << "Invalid day" << std::endl;
