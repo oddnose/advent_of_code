@@ -6,6 +6,7 @@ set(SOURCE_FILES
 	src/2026/day_1.cpp
 	src/2026/day_2.cpp
 	src/2026/day_3.cpp
+	src/2026/day_4.cpp
 )
 set(CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -g")
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
